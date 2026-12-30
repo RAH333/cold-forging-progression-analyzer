@@ -1,0 +1,35 @@
+{
+  "workpiece_materials": {
+    "AISI_1018_Carbon_Steel": {
+      "yield_strength_mpa": 370,
+      "strength_coefficient_K_mpa": 600,
+      "strain_hardening_exponent_n": 0.19,
+      "max_allowable_upset_ratio": 2.3,
+      "max_area_reduction_per_pass": 0.45
+    },
+    "AISI_4140_Alloy_Steel": {
+      "yield_strength_mpa": 415,
+      "strength_coefficient_K_mpa": 850,
+      "strain_hardening_exponent_n": 0.14,
+      "max_allowable_upset_ratio": 2.0,
+      "max_area_reduction_per_pass": 0.35
+    },
+    "SS_304_Stainless": {
+      "yield_strength_mpa": 215,
+      "strength_coefficient_K_mpa": 1275,
+      "strain_hardening_exponent_n": 0.45,
+      "max_allowable_upset_ratio": 1.8,
+      "max_area_reduction_per_pass": 0.30
+    }
+  },
+  "tool_materials": {
+    "M2_High_Speed_Steel": {
+      "compressive_yield_mpa": 2200,
+      "recommended_coating": "TiAlN"
+    },
+    "WC_Co_Tungsten_Carbide": {
+      "compressive_yield_mpa": 4500,
+      "recommended_coating": "TiCN"
+    }
+  }
+}
